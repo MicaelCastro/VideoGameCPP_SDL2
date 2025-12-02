@@ -47,6 +47,15 @@ e ambientado no universo de **Futurama**. Abaixo estão
 
 ---
 
+🎥 Demonstração
+
+Abaixo encontra a demonstração em vídeo do jogo em funcionamento.
+
+### Demonstração do jogo
+[🎬 **Ver vídeo da demonstração** (MP4)](Demo/demo.mp4)
+
+---
+
 ## 🎨 Assets
 
 Os seguintes ficheiros devem estar na mesma pasta do executável:
